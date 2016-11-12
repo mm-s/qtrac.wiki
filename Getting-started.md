@@ -2,9 +2,10 @@
 
 The "Qt Intrumentation Kit" (aka QIT) is 
 
-0 Have your copy of Qt libraries source package ready 
+0 Have your copy of Qt libraries source package ready, e.g. download it
 
-    e.g. ~/qt-bla_4.7.tar.gz
+    wget http://download.qt.io/official_releases/qt/5.7/5.7.0/single/qt-everywhere-opensource-src-5.7.0.tar.gz
+
 
 1 Download and unpack the latest QIT (Qt Intrumentation Kit)
 
