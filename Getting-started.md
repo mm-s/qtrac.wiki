@@ -1,6 +1,15 @@
 # Qtrac - Getting Started
 
-The "Qt Intrumentation Kit" (aka QIT) is 
+The "Qt Intrumentation Kit" (aka QIT) is the core piece of Qtrac. Technically it is a patch to Qt 
+sources that injects an spy able to collect key information about the dynamics of the running
+application, this information is sent out to a file or to another process in the same compute or
+in a remote machine which can post-process the raw information in real time and show valuable
+information for debugging.
+
+Prerequisites
+Linux 
+    quilt
+
 
 0 Have your copy of Qt libraries source package ready, e.g. download it
 
