@@ -3,6 +3,7 @@
 The "Qt Intrumentation Kit" (aka QIT) is 
 
 0 Have your copy of Qt libraries source package ready 
+
     e.g. ~/qt-bla_4.7.tar.gz
 
 1 Download and unpack the latest QIT (Qt Intrumentation Kit)
