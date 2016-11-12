@@ -6,4 +6,4 @@ With Qtrac you can understand the dynamics of your application helping you to fo
 
 Read more info:
 
-* Getting started
+  * [[Getting started]]
