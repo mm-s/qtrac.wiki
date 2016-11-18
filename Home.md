@@ -1,7 +1,7 @@
 ![QTrac](http://qtrac.org/img/logosq150.png)
 Qtrac is a cute Signal/Slot analysis tool for Qt applications.
 It can improve your learning and/or debugging experience with a nice visual
-introspection to know what is going on during the execution of your program.
+introspection, helping you to know what is going on during the execution of your program.
 
 With Qtrac you can understand the dynamics of your application helping you to follow the logic flow
 and to discover which objects are relevant during particular use cases along with their interactions.
