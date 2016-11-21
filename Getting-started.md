@@ -1,10 +1,20 @@
 # Qtrac - Getting Started
 
-The "Qt Intrumentation Kit" (aka QIK) is the core piece of Qtrac. Technically it is a patch to Qt 
-sources that injects an spy able to collect key information about the dynamics of the running
-application, this information is sent out to a file or to another process in the same compute or
-in a remote machine which can post-process the raw information in real time and show valuable
-information for debugging.
+The "Qt Intrumentation Kit" (aka qik) is the core piece of Qtrac. Technically it is an
+instrumentation patch to the [Qt Libraries](https://www.qt.io) source package
+able to collect key information about the dynamics of the running
+application, this information is delivered in real time (in parallel to the program execution) out to a file or to another process local or remote.
+
+# TL;DR
+1.- have ready your source package of qt (or download it from https://www.qt.io)
+2.- git clone qik
+3.- qik/bin/apply <path to qt package>
+4.- compile the patched Qt libraries
+
+# example
+wget http://download.qt.io/official_releases/qt/5.7/5.7.0/single/qt-everywhere-opensource-src-5.7.0.tar.gz
+
+
 
 Prerequisites
 Linux 
