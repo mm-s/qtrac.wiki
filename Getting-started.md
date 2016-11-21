@@ -9,8 +9,9 @@ application, this information is delivered in real time (in parallel to the prog
  * check you have [quilt](https://en.wikipedia.org/wiki/Quilt_(software)) installed in your system. 
  * have ready your source package of qt (or download it from https://www.qt.io)
  * clone qtrac github repository
- * qtrac/bin/apply <path-to-Qt-package>
+ * execute qtrac/bin/apply <path-to-Qt-package>
  * compile the patched Qt libraries
+ * tell to your application build system to use your new version of Qt
 
 ## Example:
 ```
