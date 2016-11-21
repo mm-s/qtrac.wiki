@@ -1,4 +1,14 @@
-![QTrac](http://qtrac.org/img/logosq150.png)
+![Qik](http://qtrac.org/img/logosq150.png)
+
+Qik is an analysis tool for Qt applications.
+It can improve your learning and/or debugging experience by recording
+the activity of Signals and Slots.
+
+Read more info:
+
+  * [[Getting started]]
+
+#Qtrac Pro
 
 Qtrac is an analysis tool for Qt applications.
 It can improve your learning and/or debugging experience with a nice visual
@@ -8,6 +18,3 @@ recording and visualizing the activity of Signals and Slots.
 With Qtrac you can understand the dynamics of your application helping you to follow the logic flow
 and to discover which objects are relevant during particular use cases along with their interactions.
 
-Read more info:
-
-  * [[Getting started]]
