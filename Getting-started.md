@@ -6,6 +6,7 @@ able to collect key information about the dynamics of the running
 application, this information is delivered in real time (in parallel to the program execution) out to a file or to another process local or remote.
 
 ## TL;DR
+ * check you have [quilt](https://en.wikipedia.org/wiki/Quilt_(software)) installed in your system. 
  * have ready your source package of qt (or download it from https://www.qt.io)
  * clone qtrac github repository
  * qtrac/bin/apply <path-to-Qt-package>
@@ -13,7 +14,7 @@ application, this information is delivered in real time (in parallel to the prog
 
 ## Example:
 ```
-$ quilt --version       #check you have [quilt](https://en.wikipedia.org/wiki/Quilt_(software)) installed in your system. 
+$ quilt --version       
 0.63
 $ wget http://download.qt.io/official_releases/qt/5.7/5.7.0/single/qt-everywhere-opensource-src-5.7.0.tar.gz
 $ tar -xzf qt-everywhere-opensource-src-5.7.0.tar.gz
