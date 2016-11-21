@@ -33,3 +33,4 @@ Linux
     Note that you should not use this instrumented build for other purposes but development and debug.
     For release builds of your build system you should use your regular copy of the Qt libraries.
 
+Next: [[The Basics]]
