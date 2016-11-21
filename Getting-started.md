@@ -30,7 +30,8 @@ Once the compilation process is finished you have a debug build of the patched Q
 Switching to Qt-Qtrac build in your program build system and recompiling will produce an instrumented program.
 Run your program and while tailf the log file written by qik.
 
-    Important!!. You should not use this instrumented build for other purposes but development and debug.
-    For release builds of your build system you should use your regular copy of the Qt libraries.
+    Important!!. You should not use this instrumented build
+    for purposes other than development or debug. For release
+    builds you should use your regular copy of the Qt libraries.
 
 Next: [[The Basics]]
