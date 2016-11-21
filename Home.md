@@ -8,7 +8,11 @@ the activity of Signals and Slots.
 
 Read more info:
 
-  * [[Getting started]]
+* [[Getting started]]
+* [[The Basics]]
+* [[Best Practices]]
+* [[FAQ]]
+* [[Problems and Troubleshooting]]
 
 ## Qtrac-Pro
 
