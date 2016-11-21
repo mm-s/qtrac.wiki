@@ -5,15 +5,18 @@ instrumentation patch to the [Qt Libraries](https://www.qt.io) source package
 able to collect key information about the dynamics of the running
 application, this information is delivered in real time (in parallel to the program execution) out to a file or to another process local or remote.
 
-# TL;DR
-1.- have ready your source package of qt (or download it from https://www.qt.io)
-2.- git clone qik
-3.- qik/bin/apply <path to qt package>
-4.- compile the patched Qt libraries
+## TL;DR
+ * have ready your source package of qt (or download it from https://www.qt.io)
+ * git clone qik
+ * qik/bin/apply <path to qt package>
+ * compile the patched Qt libraries
 
-# example
-wget http://download.qt.io/official_releases/qt/5.7/5.7.0/single/qt-everywhere-opensource-src-5.7.0.tar.gz
-
+## Example:
+```
+$ wget http://download.qt.io/official_releases/qt/5.7/5.7.0/single/qt-everywhere-opensource-src-5.7.0.tar.gz
+$ tar -xzf qt-everywhere-opensource-src-5.7.0.tar.gz
+$ git clone 
+```
 
 
 Prerequisites
