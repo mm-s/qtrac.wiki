@@ -12,6 +12,8 @@ Read more info:
 
 #Qtrac-Pro
 
+[Purchase Qtrac-Pro https://plasso.com/s/enOfVqJFFL]
+
 Qtrac is an analysis tool for Qt applications.
 It can improve your learning and/or debugging experience with a nice visual
 introspection, helping you to know what is going on during the execution of your program by 
