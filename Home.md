@@ -1,6 +1,6 @@
 ![Qtrac](http://qtrac.org/img/logosq150.png)
 
-#Qtrac-Qik
+## Qtrac-Qik
 
 Qtrac-Qik is an analysis tool for Qt applications.
 It can improve your learning and/or debugging experience by recording
@@ -10,7 +10,7 @@ Read more info:
 
   * [[Getting started]]
 
-#Qtrac-Pro
+## Qtrac-Pro
 
 [Purchase Qtrac-Pro] (https://plasso.com/s/enOfVqJFFL)
 
@@ -22,3 +22,5 @@ recording and visualizing the activity of Signals and Slots.
 With Qtrac you can understand the dynamics of your application helping you to follow the logic flow
 and to discover which objects are relevant during particular use cases along with their interactions.
 
+* [[GUI]]
+  - [Sequence diagram in real time](wiki/sequence_diagram)
