@@ -7,12 +7,14 @@ application, this information is delivered in real time (in parallel to the prog
 
 ## TL;DR
  * have ready your source package of qt (or download it from https://www.qt.io)
- * git clone qik
- * qik/bin/apply <path to qt package>
+ * clone qtrac github repository
+ * qtrac/bin/apply <path-to-Qt-package>
  * compile the patched Qt libraries
 
 ## Example:
 ```
+$ quilt --version       #check you have [quilt](https://en.wikipedia.org/wiki/Quilt_(software)) installed in your system. 
+0.63
 $ wget http://download.qt.io/official_releases/qt/5.7/5.7.0/single/qt-everywhere-opensource-src-5.7.0.tar.gz
 $ tar -xzf qt-everywhere-opensource-src-5.7.0.tar.gz
 $ git clone git@github.com:mm-s/qtrac.git
@@ -22,6 +24,9 @@ $ ./configure
 $ make
 ```
 
+Once the compilation process is finished you have a debug build of the patched Qt libraries that can be used instead of your regular Qt build.
+Switching to Qt-Qtrac build in your program build system and recompiling will produce an instrumented program.
+Run your program and while tailf the log file written by qik.
 
 Prerequisites
 Linux 
