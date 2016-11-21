@@ -15,7 +15,11 @@ application, this information is delivered in real time (in parallel to the prog
 ```
 $ wget http://download.qt.io/official_releases/qt/5.7/5.7.0/single/qt-everywhere-opensource-src-5.7.0.tar.gz
 $ tar -xzf qt-everywhere-opensource-src-5.7.0.tar.gz
-$ git clone 
+$ git clone git@github.com:mm-s/qtrac.git
+$ qtrac/bin/apply qt-everywhere-opensource-src-5.7.0
+$ cd qt-everywhere-opensource-src-5.7.0-qtrac-1.0
+$ ./configure
+$ make
 ```
 
 
