@@ -11,7 +11,7 @@ application, this information is delivered in real time (in parallel to the prog
  * clone qtrac github repository
  * execute qtrac/bin/apply <path-to-Qt-package>
  * compile the patched Qt libraries
- * tell to your application build system to use your new version of Qt
+ * change in your application build system the location of your new patched version of the Qt Libraries
 
 ## Example:
 ```
