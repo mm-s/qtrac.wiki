@@ -8,7 +8,8 @@ application, this information is delivered in real time (in parallel to the prog
 ## TL;DR
  * check you have [quilt](https://en.wikipedia.org/wiki/Quilt_(software)) installed in your system. 
  * have ready your source package of qt (or download it from https://www.qt.io)
- * clone qtrac github repository
+      file qt-everywhere-[opensource|commercial]-src-5.7.0.tar.gz
+ * git clone git@github.com:mm-s/qtrac.git #clone qtrac github repository
  * execute qtrac/bin/apply <path-to-Qt-package>
  * compile the patched Qt libraries
  * change in your application build system the location of your new patched version of the Qt Libraries
@@ -20,9 +21,10 @@ $ quilt --version
 $ wget http://download.qt.io/official_releases/qt/5.7/5.7.0/single/qt-everywhere-opensource-src-5.7.0.tar.gz
 $ tar -xzf qt-everywhere-opensource-src-5.7.0.tar.gz
 $ git clone git@github.com:mm-s/qtrac.git
-$ qtrac/bin/apply qt-everywhere-opensource-src-5.7.0
+$ qtrac/bin/apply ./qt-everywhere-opensource-src-5.7.0
 $ cd qt-everywhere-opensource-src-5.7.0-qtrac-1.0
-$ ./configure
+$ less README
+$ ./configure <your Qt options>
 $ make
 ```
 
