@@ -22,5 +22,4 @@ recording and visualizing the activity of Signals and Slots.
 With Qtrac you can understand the dynamics of your application helping you to follow the logic flow
 and to discover which objects are relevant during particular use cases along with their interactions.
 
-* [[GUI]]
-  - [real time Signal/Slot sequence diagram](wiki/sequence_diagram)
+* [[real-time Sequence Diagram]]
