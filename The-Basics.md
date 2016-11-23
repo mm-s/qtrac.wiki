@@ -23,3 +23,8 @@ The following entries can be found in the configuraton file (See [[Configuration
 The following environment variables can be set before launching your application, :
 
 QTRAC_NOBANNER  disables the Qtrac banner on application start.
+
+
+# Ready to go!
+ Launch your application and receive valuable Signal Slot information in the output file or in Qtrac Pro. 
+
