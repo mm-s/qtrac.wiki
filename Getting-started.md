@@ -1,4 +1,4 @@
-# Qtrac - Getting Started
+# qik
 
 The "Qt Intrumentation Kit" (aka qik) is the core piece of Qtrac. Technically it is an
 instrumentation patch to the [Qt Libraries](https://www.qt.io) source package
