@@ -9,7 +9,7 @@ application, this information is delivered in real time (in parallel to the prog
  * check you have [quilt](https://en.wikipedia.org/wiki/Quilt_(software)) installed in your system. 
  * have ready your source package of qt (or download it from https://www.qt.io)
       file qt-everywhere-[opensource|commercial]-src-5.7.0.tar.gz
- * git clone git@github.com:mm-s/qtrac.git #clone qtrac github repository
+ * clone qtrac sources (see example below)
  * execute qtrac/bin/apply <path-to-Qt-package>
  * compile the patched Qt libraries
  * change in your application build system the location of your new patched version of the Qt Libraries
@@ -19,20 +19,19 @@ application, this information is delivered in real time (in parallel to the prog
 $ quilt --version       
 0.63
 $ wget http://download.qt.io/official_releases/qt/5.7/5.7.0/single/qt-everywhere-opensource-src-5.7.0.tar.gz
-$ tar -xzf qt-everywhere-opensource-src-5.7.0.tar.gz
 $ git clone git@github.com:mm-s/qtrac.git
-$ qtrac/bin/apply ./qt-everywhere-opensource-src-5.7.0
+$ qtrac/bin/apply ./qt-everywhere-opensource-src-5.7.0.tar.gz
 $ cd qt-everywhere-opensource-src-5.7.0-qtrac-1.0
 $ less README
 $ ./configure <your Qt options>
 $ make
 ```
 
-Once the compilation process is finished you have a debug build of the patched Qt libraries that can be used instead of your regular Qt build.
-Switching to Qt-Qtrac build in your program build system and recompiling will produce an instrumented program.
+Once compiled you'll have ready a build of the Qt+Qtrac libraries that can be used instead of your regular Qt build.
+Learn how to switch between Qt+Qtrac and regular Qt in your particular build system used to compile your program; you would need to clean+recompile your program completely after each switch.
 Run your program and while tailf the log file written by qik.
 
-    Important!!. You should not use this instrumented build
+    Important!!. You should not use Qt+Qtrac instrumented build
     for purposes other than development or debug. For release
     builds you should use your regular copy of the Qt libraries.
 
