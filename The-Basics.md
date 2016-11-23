@@ -28,3 +28,6 @@ QTRAC_NOBANNER  disables the Qtrac banner on application start.
 # Ready to go!
  Launch your application and receive valuable Signal Slot information in the output file or in Qtrac Pro. 
 
+![Qtrac Pro](http://qtrac.org/img/sequence.gif)
+
+[Qtrac Pro](http://qtrac.org)
