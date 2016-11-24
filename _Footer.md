@@ -1,2 +1,2 @@
 [[Home]] | [[The Basics]] | [Problems?](Problems-and-Troubleshooting)
-![Flyer](http://qtrac.org/assets/qtrac-flyer.svg | width=100)
+<img src="http://qtrac.org/assets/qtrac-flyer.svg" alt="Qtrac Flyer" width="75">
