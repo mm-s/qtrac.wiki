@@ -1,4 +1,4 @@
-![Qtrac](http://qtrac.org/img/logosq150.png | width=75)
+![Qtrac](http://qtrac.org/img/logosq150.png | width="75")
 
 ## Qtrac-Qik
 
