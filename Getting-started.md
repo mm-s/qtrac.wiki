@@ -9,7 +9,7 @@ application, this information is delivered in real time (in parallel to the prog
  * check you have [quilt](https://en.wikipedia.org/wiki/Quilt_(software)) installed in your system. 
  * have ready your source package of qt (or download it from https://www.qt.io)
       file qt-everywhere-[opensource|commercial]-src-5.7.0.tar.gz
- * clone qtrac sources (see example below)
+ * clone qtrac sources (see example below using subversion)
  * execute qtrac/bin/apply <path-to-Qt-package>
  * compile the patched Qt libraries
  * change in your application build system the location of your new patched version of the Qt Libraries
@@ -19,7 +19,7 @@ application, this information is delivered in real time (in parallel to the prog
 $ quilt --version       
 0.63
 $ wget http://download.qt.io/official_releases/qt/5.7/5.7.0/single/qt-everywhere-opensource-src-5.7.0.tar.gz
-$ git clone git@github.com:mm-s/qtrac.git
+$ svn export https://github.com/mm-s/qtrac/trunk qtrac
 $ qtrac/bin/apply ./qt-everywhere-opensource-src-5.7.0.tar.gz
 $ cd qt-everywhere-opensource-src-5.7.0-qtrac-1.0
 $ less README
