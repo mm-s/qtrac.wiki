@@ -31,7 +31,7 @@ Once compiled you'll have ready a build of the Qt+Qtrac libraries that can be us
 Learn how to switch between Qt+Qtrac and regular Qt in your particular build system used to compile your program; you would need to clean+recompile your program completely after each switch.
 Run your program and while tailf the log file written by qik.
 
-    Important!!. You should not use Qt+Qtrac instrumented build
+    Important!!. You should not use the Qt+Qtrac instrumented build
     for purposes other than development or debug. For release
     builds you should use your regular copy of the Qt libraries.
 
