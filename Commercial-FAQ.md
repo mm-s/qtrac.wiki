@@ -5,7 +5,7 @@ Qtrac-Pro is a commercial program built on top of Qtrac-Qik providing graphical 
 
 ### Is there a trial version?
 
-There's no free trial but we do offer a 14 day period with full refund if it does not work for you.
+There is a 30 day free trial licence, just download qtrac-pro and fetch a licence, a trial licence will be automatically issued to you so you can evaluate the product without any restriction.
 
 ### Can I get a discount?
 
