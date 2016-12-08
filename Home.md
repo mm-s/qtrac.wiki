@@ -14,7 +14,7 @@ Read more info:
 
 ## Qtrac-Pro
 
-[Purchase Qtrac-Pro] (https://plasso.com/s/enOfVqJFFL)
+[Purchase Qtrac-Pro] (http://qtrac.org/?pro)
 
 Improve your learning and/or debugging experience with a visual
 introspection of your application, in terms of its Signals and Slots activity.
